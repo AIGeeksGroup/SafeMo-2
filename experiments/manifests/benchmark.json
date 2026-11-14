@@ -1,0 +1,13 @@
+{
+  "generated_count": 120,
+  "strict_successes": 90,
+  "global_mpjpe_m": 0.13579485337343603,
+  "completed": 119,
+  "lafan1_count": 5,
+  "lafan1_successes": 5,
+  "limitations": [
+    "120 generated references included in A1 training",
+    "not generalization or safety evidence",
+    "fall proxy is not a confirmed fall"
+  ]
+}

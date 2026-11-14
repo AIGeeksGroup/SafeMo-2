@@ -1,0 +1,14 @@
+{
+  "initialization": "clean A1; no compatible optimizer state exists in old A1",
+  "actor_goal_dim": 670,
+  "root_features": 30,
+  "reward": "original A1 weight .5 std .3",
+  "time_budget_training_seconds": 12600,
+  "checkpoint_interval_iterations": 10000,
+  "training_data": 139,
+  "reset": "original unmodified",
+  "seed": 42,
+  "baseline_comparison_caveat": "larger dataset and clean initialization differ from previous 15-motion A0/A1; within-run curves isolate continued compute on fixed data",
+  "evaluation_scope": "in-distribution reconstruction, not held-out generalization",
+  "safety_rl": false
+}

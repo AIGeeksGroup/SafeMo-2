@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "generation_samples": 96,
+  "generation_comparison_videos": 32,
+  "frozen_physical_rollouts": 6,
+  "physical_comparison_videos": 6,
+  "recommendation": "PARTIAL",
+  "preferred_cfg": 2.5,
+  "generation_gpu_hours": 0.027882085501526793,
+  "physical_gpu_hours": 0.18899297777252894,
+  "training": false,
+  "investigation_closed": true
+}

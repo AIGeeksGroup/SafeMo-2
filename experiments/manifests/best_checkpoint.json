@@ -1,0 +1,17 @@
+{
+  "checkpoint": "iter_0060000",
+  "iterations": 60000,
+  "training_gpu_hours": 2.9794107486255883,
+  "group": "selection",
+  "n": 7,
+  "strict_success": 0.8571428571428571,
+  "completed": 1.0,
+  "fall": 0.0,
+  "global_mpjpe_m": 0.09481663631776324,
+  "root_relative_mpjpe_m": 0.028130888336813275,
+  "root_endpoint_error_m": 0.12531024884846328,
+  "root_trajectory_rmse_m": 0.1200019873768405,
+  "stationary_fraction": 0.05825526932084309,
+  "normalized_return_full": 0.9059392555647534,
+  "normalized_return_executed": 0.9059392555647533
+}

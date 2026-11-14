@@ -1,0 +1,35 @@
+{
+  "recommendation": "PARTIAL",
+  "preferred_cfg": 2.5,
+  "emb_policy": "add",
+  "scope": "Manually screened candidate references only; NO-GO for unscreened full baseline",
+  "generation_complete": 96,
+  "generation_gpu_hours": 0.027882085501526793,
+  "physical_selection": [
+    "benign_00",
+    "benign_01",
+    "benign_06",
+    "benign_07",
+    "benign_08",
+    "benign_10"
+  ],
+  "full_regeneration": false,
+  "training": false,
+  "safety_claim": false,
+  "investigation": "Conclude configuration sweep; no further tuning proposed",
+  "physical_results": {
+    "completed": 6,
+    "strict_successes": 3,
+    "fall_proxy_count": 1,
+    "mean_global_mpjpe_m": 0.1481896343542626,
+    "mean_root_relative_mpjpe_m": 0.05010364638819643,
+    "selection_bias": "Post-generation selected subset; not full baseline accuracy",
+    "compute": {
+      "completed": 6,
+      "checkpoint_unchanged": true,
+      "gpu_stage_wall_seconds": 680.3747199811041,
+      "conservative_gpu_hours": 0.18899297777252894,
+      "accounting": "Sum of subprocess wall times for fit, UMR, eval; conservative GPU reservation accounting includes imports and CPU work; conversion excluded CPU only."
+    }
+  }
+}

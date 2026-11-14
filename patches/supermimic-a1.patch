@@ -1,0 +1,117 @@
+--- a/src/supermimic/representations.py
++++ b/src/supermimic/representations.py
+@@ -100,15 +100,15 @@
+ GOAL_FRAME_STRIDE = 5
+ 
+ # wm_goal  = [content, rel_pos_b(3*N), rel_ori_b(6*N)]
+-# actor_goal = [content, rel_ori_b(6*N)]
++# actor_goal = [content, rel_pos_b(3*N), rel_ori_b(6*N)]
+ # content = NUM_GOAL_FRAMES joint targets: per frame [joint_pos, joint_vel].
+-GOAL_REL_POS_DIM = 3 * NUM_GOAL_FRAMES  # rel_pos_b: in wm_goal only
++GOAL_REL_POS_DIM = 3 * NUM_GOAL_FRAMES  # rel_pos_b: in both goals
+ GOAL_REL_ORI_DIM = 6 * NUM_GOAL_FRAMES  # rel_ori_b: in both wm_goal and actor_goal
+ 
+ 
+ def actor_goal_dim(num_goals: int) -> int:
+-  """Number of goal dimensions seen by the actor (wm_goal minus rel_pos_b)."""
+-  return num_goals - GOAL_REL_POS_DIM
++  """Actor retains the entire motion goal, including relative root positions."""
++  return num_goals
+ 
+ 
+ PROPRIO_NOISE_HALF_WIDTHS: dict[str, float] = {
+@@ -139,9 +139,10 @@
+ 
+ 
+ def extract_actor_goal(wm_goal: torch.Tensor) -> torch.Tensor:
+-  """Extract actor goal from full WM goal by removing rel_pos_b dims."""
+-  tail = GOAL_REL_POS_DIM + GOAL_REL_ORI_DIM
+-  return torch.cat([wm_goal[..., :-tail], wm_goal[..., -GOAL_REL_ORI_DIM:]], dim=-1)
++  """Preserve the root-position window in both deployment and training."""
++  if wm_goal.shape[-1] != 670:
++    raise ValueError("G1 root-conditioned motion goal must have 670 features")
++  return wm_goal
+ 
+ 
+ def _root_loss_blocks(aux_state: torch.Tensor) -> dict[str, torch.Tensor]:
+@@ -161,12 +162,12 @@
+   target_pos: torch.Tensor,
+   target_quat: torch.Tensor,
+ ) -> tuple[torch.Tensor, torch.Tensor]:
+-  """Assemble ``(wm_goal, actor_goal)``; only wm_goal carries the rel_pos dims."""
++  """Assemble ``(wm_goal, actor_goal)``; both goals carry the rel_pos dims."""
+   rel_pos, rel_ori = assemble_anchor_window(
+     root_pos, root_quat, target_pos, target_quat
+   )
+   wm_goal = torch.cat([content, rel_pos, rel_ori], dim=-1)
+-  actor_goal = torch.cat([content, rel_ori], dim=-1)
++  actor_goal = extract_actor_goal(wm_goal)
+   return wm_goal, actor_goal
+ 
+ 
+--- a/src/supermimic/tasks/env_cfgs.py
++++ b/src/supermimic/tasks/env_cfgs.py
+@@ -145,8 +145,8 @@
+ def _goal_obs_group() -> ObservationGroupCfg:
+   """Goal group, layout ``[command, rel_pos, rel_ori]`` matching wm_goal.
+ 
+-  ``motion_anchor_pos_b`` (rel_pos) is world-model only; the deployed actor drops
+-  it by name (see the exporter), so pos and ori stay separate terms.
++  Both actor and world model retain ``motion_anchor_pos_b`` (rel_pos).
++  Export metadata preserves this same ordered list of goal terms.
+   """
+   return ObservationGroupCfg(
+     terms={
+@@ -162,6 +162,9 @@
+ def gencoord_env_cfg(play: bool = False) -> ManagerBasedRlEnvCfg:
+   """Create generalized-coordinate world model environment configuration based on G1 tracking."""
+   cfg = unitree_g1_flat_tracking_env_cfg(play=play)
++  from supermimic.root_conditioning import ROOT_POSITION_WEIGHT, ROOT_POSITION_STD
++  cfg.rewards["motion_global_root_pos"].weight = ROOT_POSITION_WEIGHT
++  cfg.rewards["motion_global_root_pos"].params["std"] = ROOT_POSITION_STD
+ 
+   cfg.commands["motion"].anchor_body_name = "pelvis"
+ 
+--- a/src/supermimic/utils/tracking_reward.py
++++ b/src/supermimic/utils/tracking_reward.py
+@@ -12,6 +12,7 @@
+ import torch
+ from mjlab.utils.lab_api.math import matrix_from_quat, quat_inv, quat_mul, yaw_quat
+ 
++from supermimic.root_conditioning import ROOT_POSITION_WEIGHT, ROOT_POSITION_STD
+ from supermimic.utils.helpers import rotation_error_magnitude, small_matmul
+ 
+ 
+@@ -67,7 +68,7 @@
+   )
+ 
+   terms: list[tuple[torch.Tensor, float, float]] = [
+-    (torch.sum((pred_pos[..., 0, :] - target_pos[..., 0, :]) ** 2, dim=-1), 0.5, 0.3),
++    (torch.sum((pred_pos[..., 0, :] - target_pos[..., 0, :]) ** 2, dim=-1), ROOT_POSITION_WEIGHT, ROOT_POSITION_STD),
+     (
+       rotation_error_magnitude(
+         pred_rot_mat[..., 0, :, :], matrix_from_quat(target_quat[..., 0, :])
+--- a/src/supermimic/runners/exporter.py
++++ b/src/supermimic/runners/exporter.py
+@@ -224,11 +224,7 @@
+   onnx_path = _export_motion_graph(wrapper, path, filename)
+   metadata = _tracking_metadata(env, run_name)
+   actor_terms = list(metadata["observation_names"])
+-  actor_goal_names = [
+-    n
+-    for n in env.observation_manager.active_terms["goal"]
+-    if n != "motion_anchor_pos_b"
+-  ]
++  actor_goal_names = list(env.observation_manager.active_terms["goal"])
+   metadata["observation_names"] = actor_terms + actor_goal_names
+   metadata["observation_history_lengths"] = [actor.history_length] * len(
+     actor_terms
+--- /dev/null
++++ b/src/supermimic/root_conditioning.py
+@@ -0,0 +1,6 @@
++"""Controlled reward variant; actor layout is identical for A1 and A2."""
++import os
++VARIANT=os.environ.get("SAFEMO_ROOT_REWARD", "A1")
++if VARIANT not in {"A1","A2"}:raise ValueError(f"Unknown root reward variant: {VARIANT}")
++ROOT_POSITION_WEIGHT=2.0 if VARIANT=="A2" else 0.5
++ROOT_POSITION_STD=1.0 if VARIANT=="A2" else 0.3

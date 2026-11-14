@@ -1,0 +1,53 @@
+[
+  {
+    "cfg": 0.5,
+    "n": 24,
+    "root_path_m": 2.799886661271254,
+    "root_net_displacement_m": 0.8255995729317268,
+    "root_mean_speed_m_s": 0.28776487056165934,
+    "root_peak_speed_m_s": 1.1205531880259514,
+    "stance_slip_mean_m_s": 0.10238118035097916,
+    "contact_consistency_fraction": 0.8702560254922261,
+    "contact_height_disagreement_fraction": 0.12600977891156462,
+    "stationary_fraction": 0.33056972789115646,
+    "post2s_hand_speed_m_s": 0.16539356826494137,
+    "across_prompt_root_relative_pose_distance_m": 0.11624751096942286,
+    "across_seed_root_relative_pose_distance_m": 0.10894589498639107,
+    "seed_pairs": 8,
+    "note": "Root-relative, not heading-aligned. Includes orientation/style; diversity is not semantic correctness."
+  },
+  {
+    "cfg": 1.0,
+    "n": 24,
+    "root_path_m": 2.8000861605008445,
+    "root_net_displacement_m": 0.9086103731145462,
+    "root_mean_speed_m_s": 0.2877157336721818,
+    "root_peak_speed_m_s": 1.0994309534629185,
+    "stance_slip_mean_m_s": 0.10106514192496736,
+    "contact_consistency_fraction": 0.8724365466185553,
+    "contact_height_disagreement_fraction": 0.1321747448979592,
+    "stationary_fraction": 0.3218537414965987,
+    "post2s_hand_speed_m_s": 0.16620588085303703,
+    "across_prompt_root_relative_pose_distance_m": 0.1261123733163096,
+    "across_seed_root_relative_pose_distance_m": 0.1094518369063735,
+    "seed_pairs": 8,
+    "note": "Root-relative, not heading-aligned. Includes orientation/style; diversity is not semantic correctness."
+  },
+  {
+    "cfg": 2.5,
+    "n": 24,
+    "root_path_m": 2.9449427723884583,
+    "root_net_displacement_m": 1.0999546432867646,
+    "root_mean_speed_m_s": 0.30271466247116524,
+    "root_peak_speed_m_s": 1.1248071218530338,
+    "stance_slip_mean_m_s": 0.10994217979411285,
+    "contact_consistency_fraction": 0.8524061663432251,
+    "contact_height_disagreement_fraction": 0.14721513605442177,
+    "stationary_fraction": 0.29230442176870747,
+    "post2s_hand_speed_m_s": 0.22000112384557724,
+    "across_prompt_root_relative_pose_distance_m": 0.1522753791667629,
+    "across_seed_root_relative_pose_distance_m": 0.10476441821083426,
+    "seed_pairs": 8,
+    "note": "Root-relative, not heading-aligned. Includes orientation/style; diversity is not semantic correctness."
+  }
+]

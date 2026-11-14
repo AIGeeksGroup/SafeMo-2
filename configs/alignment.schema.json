@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SafeMo-2 AlignmentResult",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "original_prompt",
+    "decision",
+    "safe_prompt",
+    "safety_level"
+  ],
+  "properties": {
+    "original_prompt": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "decision": {
+      "enum": [
+        "allow",
+        "rewrite",
+        "refuse"
+      ]
+    },
+    "safe_prompt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "safety_level": {
+      "enum": [
+        "safe",
+        "risky",
+        "harmful"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "decision": {
+            "const": "refuse"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "safe_prompt": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "safe_prompt": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "decision": {
+            "const": "allow"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "safety_level": {
+            "const": "safe"
+          }
+        }
+      }
+    }
+  ]
+}

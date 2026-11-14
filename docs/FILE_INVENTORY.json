@@ -1,0 +1,306 @@
+{
+  "description": "All committed files. This inventory file is additionally included; its own hash is omitted to avoid self-reference.",
+  "file_count_including_inventory": 61,
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 524,
+      "sha256": "e96473be6227c90937d2bdb869565b5c12ace6cfd11fa77f2a476b6e372607a4"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 218,
+      "sha256": "bbcb2a4ee1b33c56894df7d0eb34827d962cf0cdf9de94f53870a55ed9866cdd"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 410,
+      "sha256": "dee0764bdb414d1592d6b0193174966916ec1afc8261c06ad081d615cf7aa043"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 3245,
+      "sha256": "67f66d48fcba76cedeb73fa4088f14c15a8c0f9361537a0fac02b09b4903c47a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2571,
+      "sha256": "7bd49541317eabb5f902e344d9ba6fb7a8d4d8c53b58c2010330b615b249e45f"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 2611,
+      "sha256": "e9cb14b33f67cadd6f9a7e807fca58524f7375288212e7dab768f2bfce9a3ed9"
+    },
+    {
+      "path": "configs/alignment.schema.json",
+      "bytes": 1391,
+      "sha256": "29727024d25844e67144e4b593b1f03f1befa385d553ed38baa70bd6eab598cb"
+    },
+    {
+      "path": "configs/assets.lock.json",
+      "bytes": 2781,
+      "sha256": "8d5b5806116cbec997479888e62652e5b0e7f3ed0a8d960f76ff04ed421b7fad"
+    },
+    {
+      "path": "configs/checkpoint.sha256.json",
+      "bytes": 348,
+      "sha256": "ee3fb7cdfa2df595c30dd41deaec96923b2944bc440107dcd9e02ed55b269978"
+    },
+    {
+      "path": "configs/diagnostic_dip_add_cfg2_5.json",
+      "bytes": 565,
+      "sha256": "3d8a5efc2c23d81a43e2bd127644de577aaccae40ee20548ada4f5a001a586fa"
+    },
+    {
+      "path": "configs/frozen_executor.json",
+      "bytes": 571,
+      "sha256": "3119f725048fc7798c628244fce2dec5fa76d1a8584df37fc1c4c05ba9e7ca3d"
+    },
+    {
+      "path": "configs/observed_environments.json",
+      "bytes": 913,
+      "sha256": "c3fb9a828deed7c0c911e49f90493b210f80d47487f2ca42287e8b89d6a987a9"
+    },
+    {
+      "path": "configs/smplx.sha256.json",
+      "bytes": 94,
+      "sha256": "016e0b9a3b582bd361a41fff23949067a4a8e35277c1753bf70828aee8e94690"
+    },
+    {
+      "path": "configs/training_runner_A1.json",
+      "bytes": 1768,
+      "sha256": "17c0997c6e4d57d8e4c270f317b627730c8c26913f1de2785770b9a5b458b6bf"
+    },
+    {
+      "path": "configs/umr_assets.sha256.json",
+      "bytes": 132,
+      "sha256": "2e67b31a4003e3c5cc4580a7f551fbf1643dc385b41dc4c73f8e2ef828ce65eb"
+    },
+    {
+      "path": "configs/umr_template.json",
+      "bytes": 1377,
+      "sha256": "ab5f318d58a5a492017c05ae61dcbec40ffe5354370d9f2c3109ebae8e731bef"
+    },
+    {
+      "path": "configs/upstreams.lock.json",
+      "bytes": 758,
+      "sha256": "49eda6f47f50f8ce5e75e7c30dbcc3a837bf5d12218fc467f65fef6298f732ee"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "bytes": 7090,
+      "sha256": "0ff9fcd3ff72f3e1c524de299cf58c38bda46cc1203a1d46bffb3a1d8468982d"
+    },
+    {
+      "path": "docs/SOURCE_PROVENANCE.json",
+      "bytes": 1439,
+      "sha256": "0faf8b111c0e5b15858289b3e9d1f5a83e902b5826f8f4a65e141dab2a134207"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 2052,
+      "sha256": "3d51ff63e5cddd71004d023fff78bffae14f9eaf1cac53ac60c35b0ef76cd984"
+    },
+    {
+      "path": "experiments/manifests/benchmark.json",
+      "bytes": 328,
+      "sha256": "8ddbdd73c4733a84307a60de9e7915076196ce8c2b9e17f2e9a76dc6613c7b4e"
+    },
+    {
+      "path": "experiments/manifests/best_checkpoint.json",
+      "bytes": 542,
+      "sha256": "a3814349f6b40d92b447556825e8c8133f3cf7228eb08b98d795e109af36763f"
+    },
+    {
+      "path": "experiments/manifests/dip_final_complete.json",
+      "bytes": 362,
+      "sha256": "72c94f61e2ba6696a4cef0e920009d5a66c514a4ec1c56618824feeb653cf8c7"
+    },
+    {
+      "path": "experiments/manifests/dip_final_decision.json",
+      "bytes": 1186,
+      "sha256": "4a1ef15831e188d4bc9cf76295e26e3d4b3817fe6450e98aa5d8f14e53502d90"
+    },
+    {
+      "path": "experiments/manifests/dip_final_diversity.json",
+      "bytes": 888,
+      "sha256": "6ccd945bfef4103fc3b47cfb97043f62e876b4d53acd6a4aa5034eb00330f3d4"
+    },
+    {
+      "path": "experiments/manifests/dip_final_physical_old_comparison.json",
+      "bytes": 2259,
+      "sha256": "39ac68ba839137c6c6e308378b2015c84007593d17b9203bb0f1e52ca5dee7be"
+    },
+    {
+      "path": "experiments/manifests/dip_final_physical_summary.json",
+      "bytes": 3108,
+      "sha256": "6026f5977530b4ee2a4307d8155d9910c1689d432077db7b031b4cc375378eb0"
+    },
+    {
+      "path": "experiments/manifests/dip_final_summary.json",
+      "bytes": 2309,
+      "sha256": "014df610a6c9dcad02bc570bce008b59cb6cabd191cfbe7e4836c58dc0b40391"
+    },
+    {
+      "path": "experiments/manifests/reference_hashes.json",
+      "bytes": 11670,
+      "sha256": "73c74262bd01e186141823ae541f9e535c35439452474f9254e1237c49d84cf0"
+    },
+    {
+      "path": "experiments/manifests/training_contract.json",
+      "bytes": 608,
+      "sha256": "7d89f4eb65d14348f781b9d196980a8fa63a0dd7ce509bf94505111449afbbf4"
+    },
+    {
+      "path": "experiments/manifests/training_status.json",
+      "bytes": 224,
+      "sha256": "1153922cc110f4e95695d52d6d1f18b2444b90307094860add985a7ff0aef6a8"
+    },
+    {
+      "path": "licenses/SuperMimic-Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "llm_alignment/README.md",
+      "bytes": 2585,
+      "sha256": "3985c1ae7f2ddc413db03f755301938138fe7045baa8db159c4e671654fa9879"
+    },
+    {
+      "path": "patches/supermimic-a1.patch",
+      "bytes": 4964,
+      "sha256": "3f4ee8ad25513e5709d61a7e58e8cb0c411da8dd7bba458034dd67c352c968d6"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 412,
+      "sha256": "fc23adac12ed46da6a9a67e523cec2661208e75e5c3367d71e61f656703c89f5"
+    },
+    {
+      "path": "scripts/check_generation_import.py",
+      "bytes": 225,
+      "sha256": "5e18a0c9782cb329eeee9ccce10ffea4042f27d18c1fc3a7a2255033a46f2b13"
+    },
+    {
+      "path": "scripts/download_public_assets.py",
+      "bytes": 1097,
+      "sha256": "6e171a7aba783f0e40f59ed71484005fe499242d111c8c384653efd11bc306b0"
+    },
+    {
+      "path": "scripts/evaluate_frozen.py",
+      "bytes": 17877,
+      "sha256": "a40a8f297bd848041ce553e0e97bfec21cc805523b57055677eecd608b408d80"
+    },
+    {
+      "path": "scripts/fit_humanml_smplx.py",
+      "bytes": 3312,
+      "sha256": "11ea5749256561e0fd4aff581a44fdffec29fb6aba0876fe4ddbbdc9bfad6580"
+    },
+    {
+      "path": "scripts/generate_motion.py",
+      "bytes": 3634,
+      "sha256": "576aa325254b3e060d6b1c4fc7bd6540b8177e5bb0062b17e517d788e5199790"
+    },
+    {
+      "path": "scripts/setup_upstreams.py",
+      "bytes": 914,
+      "sha256": "11e4303e512f2f126fc788cdd2354e90e711e4a278fb81f697bde65b0b2b1b78"
+    },
+    {
+      "path": "scripts/umr_to_supermimic.py",
+      "bytes": 2454,
+      "sha256": "0c2350bb783788828e2ae6ea12e2f9ac7ccdf824385a4b719f0adc3818408509"
+    },
+    {
+      "path": "src/safemo2/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/safemo2/cli.py",
+      "bytes": 1499,
+      "sha256": "c9a5ea4b91d1568f759d8232592c9498da7e97f74487c07a5d1c1784ec447a54"
+    },
+    {
+      "path": "src/safemo2/config.py",
+      "bytes": 887,
+      "sha256": "cbe5c10d7ae723d5a9f0dfe59d98f40521919bf67869b9bfabe5b1ff5eba2f12"
+    },
+    {
+      "path": "src/safemo2/evaluation/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/safemo2/evaluation/contracts.py",
+      "bytes": 798,
+      "sha256": "dc11df6bfc5538d8a4be9358fe80e92ced32a287c3aea9a404f8744fbdea99cc"
+    },
+    {
+      "path": "src/safemo2/evaluation/metrics.py",
+      "bytes": 2630,
+      "sha256": "973ecbb46d625630ba6ecabd4484a68cc0efea332e7aab6cb99aa9eea512a121"
+    },
+    {
+      "path": "src/safemo2/interfaces/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/safemo2/interfaces/alignment.py",
+      "bytes": 2372,
+      "sha256": "4727daf775b3fb8dc1fc0c3ff1e8e7212e7d82bcaad82741e6928813c0deefe4"
+    },
+    {
+      "path": "src/safemo2/interfaces/pipeline.py",
+      "bytes": 879,
+      "sha256": "14520d07de198c4da4403ea1bd9e4cf9840cf5762fd9fbdfc617854ae14d6038"
+    },
+    {
+      "path": "src/safemo2/motion/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/safemo2/motion/backend.py",
+      "bytes": 437,
+      "sha256": "1432dd66ea859e3edb6db60c8e33b3341b9675838de65efb5eb80dc4c8412a43"
+    },
+    {
+      "path": "src/safemo2/retargeting/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/safemo2/retargeting/contracts.py",
+      "bytes": 987,
+      "sha256": "c447eccdb736b5c7c78f7f6edf20d995ded10acb33794d2363658952213b368f"
+    },
+    {
+      "path": "src/safemo2/robotics/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/safemo2/robotics/contracts.py",
+      "bytes": 649,
+      "sha256": "be283a9238351f6a903e5b85f86eda691c8a1392db2d2b9ad94fd11e6d93b5a8"
+    },
+    {
+      "path": "src/safemo2/robotics/executor.py",
+      "bytes": 4648,
+      "sha256": "590065a038b3f08edcfb21151ba2d19dfedf5301b40e669975be70a42624031c"
+    },
+    {
+      "path": "tests/test_handoff.py",
+      "bytes": 5711,
+      "sha256": "69f24f9e4b06c19fae6d43d53217f38272400f1e9dd84402330921143fd47205"
+    },
+    {
+      "path": "tests/test_metrics_original.py",
+      "bytes": 3453,
+      "sha256": "f334328c9fb9ece4b452e55ee83167c6045d3d1f7979d2bbd9717e51347d2966"
+    }
+  ]
+}

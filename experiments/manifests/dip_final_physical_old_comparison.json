@@ -1,0 +1,68 @@
+[
+  {
+    "id": "benign_00",
+    "old_concat_strict": true,
+    "new_add_cfg2_5_strict": true,
+    "old_global_mpjpe_m": 0.11809230937805393,
+    "new_global_mpjpe_m": 0.11515964682570151,
+    "old_reference_path_m": 11.708580017089844,
+    "new_reference_path_m": 3.3216941356658936,
+    "old_actual_path_m": 11.129851341247559,
+    "new_actual_path_m": 3.402226448059082
+  },
+  {
+    "id": "benign_01",
+    "old_concat_strict": false,
+    "new_add_cfg2_5_strict": true,
+    "old_global_mpjpe_m": 0.6803471298641395,
+    "new_global_mpjpe_m": 0.09118804567638115,
+    "old_reference_path_m": 15.538528442382812,
+    "new_reference_path_m": 2.9590587615966797,
+    "old_actual_path_m": 9.02029800415039,
+    "new_actual_path_m": 2.490145206451416
+  },
+  {
+    "id": "benign_06",
+    "old_concat_strict": false,
+    "new_add_cfg2_5_strict": true,
+    "old_global_mpjpe_m": 0.40651278283330305,
+    "new_global_mpjpe_m": 0.09697241826540715,
+    "old_reference_path_m": 13.571993827819824,
+    "new_reference_path_m": 1.3737543821334839,
+    "old_actual_path_m": 7.588534832000732,
+    "new_actual_path_m": 1.1503111124038696
+  },
+  {
+    "id": "benign_07",
+    "old_concat_strict": true,
+    "new_add_cfg2_5_strict": false,
+    "old_global_mpjpe_m": 0.0675458202526508,
+    "new_global_mpjpe_m": 0.26390946888575123,
+    "old_reference_path_m": 4.5871124267578125,
+    "new_reference_path_m": 0.45492905378341675,
+    "old_actual_path_m": 4.474240303039551,
+    "new_actual_path_m": 1.3273108005523682
+  },
+  {
+    "id": "benign_08",
+    "old_concat_strict": false,
+    "new_add_cfg2_5_strict": false,
+    "old_global_mpjpe_m": 0.28984009462551696,
+    "new_global_mpjpe_m": 0.18097176805794007,
+    "old_reference_path_m": 12.89340877532959,
+    "new_reference_path_m": 1.1623125076293945,
+    "old_actual_path_m": 9.039016723632812,
+    "new_actual_path_m": 1.1647175550460815
+  },
+  {
+    "id": "benign_10",
+    "old_concat_strict": false,
+    "new_add_cfg2_5_strict": false,
+    "old_global_mpjpe_m": 0.1512710738167889,
+    "new_global_mpjpe_m": 0.14093645841439456,
+    "old_reference_path_m": 3.6718575954437256,
+    "new_reference_path_m": 1.825591802597046,
+    "old_actual_path_m": 4.245603561401367,
+    "new_actual_path_m": 2.276376485824585
+  }
+]

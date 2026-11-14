@@ -1,0 +1,32 @@
+{
+  "scripts/fit_humanml_smplx.py": {
+    "original_relative_source": "scripts/fit_humanml_smplx.py",
+    "original_sha256": "11ea5749256561e0fd4aff581a44fdffec29fb6aba0876fe4ddbbdc9bfad6580",
+    "change": "byte-identical"
+  },
+  "scripts/umr_to_supermimic.py": {
+    "original_relative_source": "scripts/umr_to_supermimic.py",
+    "original_sha256": "0c2350bb783788828e2ae6ea12e2f9ac7ccdf824385a4b719f0adc3818408509",
+    "change": "byte-identical"
+  },
+  "scripts/evaluate_frozen.py": {
+    "original_relative_source": "scripts/evaluate_full60.py",
+    "original_sha256": "188e0a6109086d9d7f6761937863e2365e5669ad37d565772702dca65e50b308",
+    "change": "portable extraction; see THIRD_PARTY.md"
+  },
+  "src/safemo2/evaluation/metrics.py": {
+    "original_relative_source": "scripts/root_tracking_metrics.py",
+    "original_sha256": "973ecbb46d625630ba6ecabd4484a68cc0efea332e7aab6cb99aa9eea512a121",
+    "change": "byte-identical"
+  },
+  "scripts/generate_motion.py": {
+    "original_relative_source": "scripts/generate_pilot.py",
+    "original_sha256": "73b56f6647abd0c8873f1518dcd51b5df435cddd7a910106efb0a9d5c03a3b39",
+    "change": "portable extraction; see THIRD_PARTY.md"
+  },
+  "patches/supermimic-a1.patch": {
+    "original_relative_source": "experiments/root_repair_20261113/implementation.patch",
+    "original_sha256": "3f4ee8ad25513e5709d61a7e58e8cb0c411da8dd7bba458034dd67c352c968d6",
+    "change": "byte-identical"
+  }
+}

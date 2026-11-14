@@ -1,0 +1,21 @@
+{
+  "actor_goal_dim": 670,
+  "root_window_features": 30,
+  "reward_variant": "A1",
+  "training": false,
+  "dependencies": "${SAFEMO_DEPS}",
+  "assets": "${SAFEMO_ASSETS}",
+  "checkpoint": "${SAFEMO_A1_CHECKPOINT}",
+  "generation_python": "${SAFEMO_GENERATION_PYTHON}",
+  "umr_python": "${SAFEMO_UMR_PYTHON}",
+  "tracking_python": "${SAFEMO_TRACKING_PYTHON}",
+  "smplx_model": "${SMPLX_MODEL_DIR}/SMPLX_NEUTRAL.npz",
+  "generation": {
+    "variant": "static",
+    "emb_policy": "concat",
+    "cfg": 1.0,
+    "seed": 1000,
+    "frames": 196
+  },
+  "gpu": "${SAFEMO_GPU}"
+}

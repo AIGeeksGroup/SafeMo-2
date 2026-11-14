@@ -1,0 +1,26 @@
+[
+  {
+    "name": "SafeMo",
+    "url": "https://github.com/AIGeeksGroup/SafeMo.git",
+    "commit": "f6141b04d1eb6d8c4a30c0415a3714826099d119",
+    "license": "NO ROOT LICENSE FOUND; fetch upstream, do not redistribute"
+  },
+  {
+    "name": "UMR",
+    "url": "https://github.com/hanyang9/UMR.git",
+    "commit": "d1cdaedaf67a827198da71c5fa831f48b2e51f91",
+    "license": "MIT"
+  },
+  {
+    "name": "supermimic",
+    "url": "https://github.com/HybridRobotics/supermimic.git",
+    "commit": "abc124c1bd5976341034668af3d12c087f2f1f55",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "mjlab_research",
+    "url": "https://github.com/HybridRobotics/mjlab_research.git",
+    "commit": "dd51a9fcc98791a2f0b018b3c7f71a3eefd5ecdd",
+    "license": "Apache-2.0"
+  }
+]

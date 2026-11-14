@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "iterations": 71419,
+  "training_seconds": 12600.06023432687,
+  "training_gpu_hours": 3.5000167319013014,
+  "total_wall_seconds": 7772.360581874847,
+  "checkpoint_io_seconds": 5.466241225600243
+}

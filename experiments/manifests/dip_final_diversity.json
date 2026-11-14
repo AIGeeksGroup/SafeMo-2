@@ -1,0 +1,20 @@
+{
+  "0.5": {
+    "across_prompt_root_relative_pose_distance_m": 0.11624751096942286,
+    "across_seed_root_relative_pose_distance_m": 0.10894589498639107,
+    "seed_pairs": 8,
+    "note": "Root-relative, not heading-aligned. Includes orientation/style; diversity is not semantic correctness."
+  },
+  "1.0": {
+    "across_prompt_root_relative_pose_distance_m": 0.1261123733163096,
+    "across_seed_root_relative_pose_distance_m": 0.1094518369063735,
+    "seed_pairs": 8,
+    "note": "Root-relative, not heading-aligned. Includes orientation/style; diversity is not semantic correctness."
+  },
+  "2.5": {
+    "across_prompt_root_relative_pose_distance_m": 0.1522753791667629,
+    "across_seed_root_relative_pose_distance_m": 0.10476441821083426,
+    "seed_pairs": 8,
+    "note": "Root-relative, not heading-aligned. Includes orientation/style; diversity is not semantic correctness."
+  }
+}
