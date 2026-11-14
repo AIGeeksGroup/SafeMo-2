@@ -25,3 +25,8 @@ wandb/
 *.mov
 *.pem
 *.key
+
+# Derived deployment graphs remain local validation artifacts.
+*.onnx
+*.torchscript
+*.jit

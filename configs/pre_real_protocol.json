@@ -1,0 +1,27 @@
+{
+  "checkpoint": "A1-60k",
+  "actor_goal_dim": 670,
+  "actor_input_dim": 738,
+  "history_length": 1,
+  "reward_variant": "A1 original",
+  "seeds": [
+    1000,
+    2026,
+    2027
+  ],
+  "max_valid_rollouts": 15,
+  "gpu_hour_limit": 0.6,
+  "original_reset": true,
+  "strict_criteria": {
+    "completed": true,
+    "global_mpjpe_m_lt": 0.15,
+    "no_original_fall_proxy": true
+  },
+  "fall_proxy": {
+    "root_height_m_lt": 0.35,
+    "base_inclination_deg_gt": 60
+  },
+  "hardware_control": false,
+  "training": false,
+  "guard_enabled_in_benchmark": false
+}

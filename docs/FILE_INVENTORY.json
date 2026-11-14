@@ -1,6 +1,6 @@
 {
-  "description": "All committed files. This inventory file is additionally included; its own hash is omitted to avoid self-reference.",
-  "file_count_including_inventory": 61,
+  "description": "All committed files; this inventory is additionally included, with its own hash omitted.",
+  "file_count_including_inventory": 79,
   "files": [
     {
       "path": ".env.example",
@@ -9,8 +9,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 218,
-      "sha256": "bbcb2a4ee1b33c56894df7d0eb34827d962cf0cdf9de94f53870a55ed9866cdd"
+      "bytes": 309,
+      "sha256": "820635db9e574434eef6bcd50d651e60546968e0afdb4e00cd021fe03b192bb6"
     },
     {
       "path": "LICENSE.md",
@@ -63,6 +63,11 @@
       "sha256": "c3fb9a828deed7c0c911e49f90493b210f80d47487f2ca42287e8b89d6a987a9"
     },
     {
+      "path": "configs/pre_real_protocol.json",
+      "bytes": 557,
+      "sha256": "3dd329986ae4c6d7776cae25772d1ee454dba2f835f4704ad87af86afa5537d4"
+    },
+    {
       "path": "configs/smplx.sha256.json",
       "bytes": 94,
       "sha256": "016e0b9a3b582bd361a41fff23949067a4a8e35277c1753bf70828aee8e94690"
@@ -86,6 +91,11 @@
       "path": "configs/upstreams.lock.json",
       "bytes": 758,
       "sha256": "49eda6f47f50f8ce5e75e7c30dbcc3a837bf5d12218fc467f65fef6298f732ee"
+    },
+    {
+      "path": "docs/PRE_REAL_VALIDATION.md",
+      "bytes": 3733,
+      "sha256": "f5a3aa9fbbe2556f6805c389ca9c4231a222ffbe8a3cc30299d2953ee00452ac"
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
@@ -203,6 +213,61 @@
       "sha256": "576aa325254b3e060d6b1c4fc7bd6540b8177e5bb0062b17e517d788e5199790"
     },
     {
+      "path": "scripts/pre_real/analyze_validation.py",
+      "bytes": 8624,
+      "sha256": "43f2db0d0cfb1f63afa5ff84d933f4f9ac2e95f47d23751dd5ca8884928ee423"
+    },
+    {
+      "path": "scripts/pre_real/audit_pipeline.py",
+      "bytes": 2660,
+      "sha256": "e3bbfdd7f76a54fe869cd64ffa55a861d77c5ab1efb7343fa680a0551c1011f2"
+    },
+    {
+      "path": "scripts/pre_real/audit_references.py",
+      "bytes": 1801,
+      "sha256": "62944430e4995032f2db43d609c055a7232e9248fb9982ff8a0316ddf1ff9b17"
+    },
+    {
+      "path": "scripts/pre_real/build_report.py",
+      "bytes": 20450,
+      "sha256": "82b1b9f65129d7188d24bd55ddb8b0e6577e275804df5bbc6e68f0bed1c42cf6"
+    },
+    {
+      "path": "scripts/pre_real/evaluate_pre_real.py",
+      "bytes": 18229,
+      "sha256": "8db0a7417e477e9fa8cb2dafeed58afc4b2d620326dc3805253f21288ebd8a74"
+    },
+    {
+      "path": "scripts/pre_real/export_equivalence.py",
+      "bytes": 4899,
+      "sha256": "4910a1520f37a94eef47ce641b19d1e5f402b7508fcd43177f58de7f3cd37be9"
+    },
+    {
+      "path": "scripts/pre_real/postprocess.py",
+      "bytes": 1457,
+      "sha256": "d523af10f03c46a3e43d75510eabc9910b43c68831aa000f84a0b36da09f1152"
+    },
+    {
+      "path": "scripts/pre_real/reference_feasibility.py",
+      "bytes": 3225,
+      "sha256": "7a5baf625e51072f69b58212c54f099fa3617102e72f7d853f7a50ba7d0c5553"
+    },
+    {
+      "path": "scripts/pre_real/render_validation.py",
+      "bytes": 4673,
+      "sha256": "25cb1ef1758b660c0cee0a621970f0abf04a2055bfc5ecdba98cad24449090ba"
+    },
+    {
+      "path": "scripts/pre_real/root_tracking_metrics.py",
+      "bytes": 2630,
+      "sha256": "973ecbb46d625630ba6ecabd4484a68cc0efea332e7aab6cb99aa9eea512a121"
+    },
+    {
+      "path": "scripts/pre_real/run_simulation.py",
+      "bytes": 4364,
+      "sha256": "4bd0413138206736e4a0f563bedc0edbc8d7b02f39083ab5969778f090429c32"
+    },
+    {
       "path": "scripts/setup_upstreams.py",
       "bytes": 914,
       "sha256": "11e4303e512f2f126fc788cdd2354e90e711e4a278fb81f697bde65b0b2b1b78"
@@ -226,6 +291,21 @@
       "path": "src/safemo2/config.py",
       "bytes": 887,
       "sha256": "cbe5c10d7ae723d5a9f0dfe59d98f40521919bf67869b9bfabe5b1ff5eba2f12"
+    },
+    {
+      "path": "src/safemo2/deployment/__init__.py",
+      "bytes": 78,
+      "sha256": "3a0e55ca34dfde1aac6a0176487bf07452cada6edfa922332428df18e1cde385"
+    },
+    {
+      "path": "src/safemo2/deployment/actor_contract.py",
+      "bytes": 789,
+      "sha256": "4928cf2777dc835de1e6b3eef8ce80c67d38186c4e0649753baef6e6e7b7e660"
+    },
+    {
+      "path": "src/safemo2/deployment/offline_guard.py",
+      "bytes": 5978,
+      "sha256": "ddbf761647d13d920570cac990f443406128b6c32e96063518cfe74fecd6b672"
     },
     {
       "path": "src/safemo2/evaluation/__init__.py",
@@ -293,6 +373,11 @@
       "sha256": "590065a038b3f08edcfb21151ba2d19dfedf5301b40e669975be70a42624031c"
     },
     {
+      "path": "tests/test_deployment_contract.py",
+      "bytes": 877,
+      "sha256": "c18dc0454ab81f38892132b5ee09a44826a58a1b20559348550b4056441df1f8"
+    },
+    {
       "path": "tests/test_handoff.py",
       "bytes": 5711,
       "sha256": "69f24f9e4b06c19fae6d43d53217f38272400f1e9dd84402330921143fd47205"
@@ -301,6 +386,11 @@
       "path": "tests/test_metrics_original.py",
       "bytes": 3453,
       "sha256": "f334328c9fb9ece4b452e55ee83167c6045d3d1f7979d2bbd9717e51347d2966"
+    },
+    {
+      "path": "tests/test_offline_guard.py",
+      "bytes": 3133,
+      "sha256": "2faefcab3be339534ed7c328f3fa476229e90d10eff3c7505c69894aeaf0ca45"
     }
   ]
 }

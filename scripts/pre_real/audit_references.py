@@ -1,0 +1,9 @@
+import argparse,json,hashlib,numpy as np
+from pathlib import Path
+p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);a=p.parse_args();O=a.output
+limits=json.loads((O/'historical_sim_limits.json').read_text());soft=np.array(limits['joint_soft_limits']);hard=np.array(limits['joint_hard_limits']);rows=[]
+for c in json.loads((O/'selection.json').read_text()):
+ d=dict(np.load(c['path']));q=d['joint_pos'];v=d['joint_vel'];clipped=np.clip(q[0],soft[:,0],soft[:,1]);delta=clipped-q[0]
+ assert list(d['joint_names'])==limits['joint_names'];assert all(np.isfinite(d[k]).all() for k in ['joint_pos','joint_vel','root_pos_w','root_quat_w'])
+ rows.append(dict(case_id=c['id'],sha256=hashlib.sha256(Path(c['path']).read_bytes()).hexdigest(),frames=len(q),fps=float(np.asarray(d['fps']).reshape(-1)[0]),duration_s=(len(q)-1)/float(np.asarray(d['fps']).reshape(-1)[0]),initial_soft_clip_max_rad=float(abs(delta).max()),initial_clipped_joints={n:float(x) for n,x in zip(limits['joint_names'],delta) if abs(x)>1e-5},full_reference_hard_violation_max_rad=float(np.maximum(np.maximum(hard[:,0]-q,q-hard[:,1]),0).max()),initial_reference_joint_speed_max_rad_s=float(abs(v[0]).max()),initial_root_pos=d['root_pos_w'][0].tolist(),initial_root_quat_wxyz=d['root_quat_w'][0].tolist(),reference_root_path_m=float(np.linalg.norm(np.diff(d['root_pos_w'],axis=0),axis=1).sum()),arrays={k:dict(shape=list(x.shape),dtype=str(x.dtype)) for k,x in d.items()},scope='Read-only numerical audit using historical unchanged simulator limits. Reset differences measured separately in new rollouts.'))
+(O/'reference_audit.json').write_text(json.dumps(rows,indent=2));print(json.dumps([{k:x[k] for k in ['case_id','initial_soft_clip_max_rad','full_reference_hard_violation_max_rad']} for x in rows],indent=2))
