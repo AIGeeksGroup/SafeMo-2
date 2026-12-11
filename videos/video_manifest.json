@@ -1,0 +1,38 @@
+{
+  "counts": {
+    "reels_and_grids": 9,
+    "unsafe_h40": 20,
+    "unsafe_rt80": 80,
+    "unsafe_val42": 20,
+    "unsafe_showcase": 32,
+    "safe_h40": 20,
+    "safe_val42": 22,
+    "safe_showcase": 32
+  },
+  "stats": {
+    "val_unsafe_smu": {
+      "n": 20,
+      "survived": 20,
+      "mean_mpjpe_cm": 5.97,
+      "mean_vpeak": 2.91
+    },
+    "val_safe_smu": {
+      "n": 22,
+      "survived": 22,
+      "mean_mpjpe_cm": 3.0,
+      "mean_vpeak": 1.73
+    },
+    "sc_unsafe_smu": {
+      "n": 32,
+      "survived": 32,
+      "mean_mpjpe_cm": 5.82,
+      "mean_vpeak": 2.86
+    },
+    "sc_safe_smu": {
+      "n": 32,
+      "survived": 32,
+      "mean_mpjpe_cm": 2.99,
+      "mean_vpeak": 1.99
+    }
+  }
+}
